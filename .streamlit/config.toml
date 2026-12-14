@@ -1,0 +1,6 @@
+[server]
+# Don't stop at a terminal prompt asking for an email on first run.
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false

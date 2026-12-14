@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 798 >>
+stream
+BT /F1 12 Tf 15 TL 60 780 Td
+(Lecture 2: Queues) Tj T*
+() Tj T*
+(A queue is a linear data structure that follows the FIFO principle:) Tj T*
+(First In, First Out. Elements are added at the back \(rear\)) Tj T*
+(and removed from the front.) Tj T*
+() Tj T*
+(Core operations:) Tj T*
+(- enqueue\(x\): add x to the back of the queue - O\(1\)) Tj T*
+(- dequeue\(\): remove and return the front element - O\(1\)) Tj T*
+(- front\(\): look at the front element without removing it - O\(1\)) Tj T*
+() Tj T*
+(Why not a Python list? list.pop\(0\) is O\(n\), because every other) Tj T*
+(element must shift one place left. Use collections.deque instead:) Tj T*
+(  from collections import deque) Tj T*
+(  q = deque\(\)) Tj T*
+(  q.append\(1\)      # enqueue) Tj T*
+(  q.popleft\(\)      # dequeue, O\(1\)) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 878 >>
+stream
+BT /F1 12 Tf 15 TL 60 780 Td
+(Variants of queues) Tj T*
+() Tj T*
+(- Circular queue: a fixed-size array where the rear wraps around) Tj T*
+(  to the start, so freed slots at the front are reused.) Tj T*
+(- Priority queue: each element has a priority; the element with the) Tj T*
+(  highest priority leaves first. In Python: the heapq module) Tj T*
+(  \(a binary min-heap\), push and pop in O\(log n\).) Tj T*
+(- Deque \(double-ended queue\): add and remove at both ends in O\(1\).) Tj T*
+() Tj T*
+(Typical uses:) Tj T*
+(- Print jobs and task scheduling \(first come, first served\).) Tj T*
+(- Breadth-First Search \(BFS\) in graphs uses a queue to visit) Tj T*
+(  nodes level by level.) Tj T*
+(- Buffers between a producer and a consumer.) Tj T*
+() Tj T*
+(Stack vs queue: a stack removes the NEWEST element \(LIFO\),) Tj T*
+(a queue removes the OLDEST element \(FIFO\).) Tj T*
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000001040 00000 n 
+0000001166 00000 n 
+0000002095 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+2221
+%%EOF

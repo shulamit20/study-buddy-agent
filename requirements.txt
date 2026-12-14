@@ -1,0 +1,9 @@
+# Python 3.10+ required (google-adk). Tested with Python 3.13.
+google-genai>=3.9
+google-adk>=2.16
+pypdf>=7.4
+python-pptx>=1.0
+python-dotenv>=1.2
+streamlit>=1.68
+certifi
+pydantic>=2
